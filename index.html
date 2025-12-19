@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mi primera web - Semántica</title>
+    <!-- Enlazamos el archivo CSS -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Estilos en el propio html
+    <style>
+      p {
+        background-color: red;
+        color: white;
+      }
+
+      h2 {
+        font-style: italic;
+        font-size: 30px;
+        color: lightsalmon;
+      }
+    </style>
+    -->
+  </head>
+  <body>
+    <header>
+      <figure id="logo">
+        <img
+          src="img/logoRobot.png"
+          alt="Logo del sitio web. Atibot"
+          width="80px"
+        />
+      </figure>
+
+      <nav id="menu-principal">
+        <ul>
+          <li>
+            <a href="#">Home</a>
+          </li>
+          <li>
+            <a href="#blog">Blog</a>
+          </li>
+          <li>
+            <a href="#contact">Contacto </a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <!--Sección hero-->
+      <section id="hero">
+        <figure id="hero-background">
+          <img
+            src="https://images.pexels.com/photos/3094225/pexels-photo-3094225.jpeg"
+            alt="Chica Maker creando con barro"
+            width="400px"
+          />
+        </figure>
+        <div id="text-hero">
+          <h1>Mi primera web</h1>
+          <h2>Si puedes imaginarlo y soñarlo, puedes crearlo y programarlo</h2>
+          <!--Estilos en línea
+          Los estilos van dentro de la etiqueta de apertura.
+          <p style="background: red">by @cybermito</p>
+          -->
+          <p>by @cybermito</p>
+        </div>
+      </section>
+      <!--Sección para el blog-->
+      <section id="blog">
+        <h2>Blog</h2>
+        <article class="blog-post">
+          <figure class="img-post">
+            <img
+              src="https://images.pexels.com/photos/7868838/pexels-photo-7868838.jpeg"
+              alt="Maker montando un Robot"
+              width="200px"
+            />
+          </figure>
+          <div class="text-post">
+            <p>
+              Lorem ipsum dolor, sit amet consectetur adipisicing elit. Magnam
+              quia itaque perferendis fugiat esse voluptas ex consequuntur fuga!
+              Ducimus quidem unde maiores sit! Sed, ullam enim. Quae rem alias
+              nisi.
+            </p>
+          </div>
+        </article>
+        <article class="blog-post">
+          <figure class="img-post">
+            <img
+              src="https://images.pexels.com/photos/7869033/pexels-photo-7869033.jpeg"
+              alt="Maker montando un Robot"
+              width="200px"
+            />
+          </figure>
+          <div class="text-post">
+            <p>
+              Lorem ipsum dolor, sit amet consectetur adipisicing elit. Magnam
+              quia itaque perferendis fugiat esse voluptas ex consequuntur fuga!
+              Ducimus quidem unde maiores sit! Sed, ullam enim. Quae rem alias
+              nisi.
+            </p>
+          </div>
+        </article>
+        <article class="blog-post">
+          <figure class="img-post">
+            <img
+              src="https://images.pexels.com/photos/7869137/pexels-photo-7869137.jpeg"
+              alt="Maker montando un Robot"
+              width="200px"
+            />
+          </figure>
+          <div class="text-post">
+            <p>
+              Lorem ipsum dolor, sit amet consectetur adipisicing elit. Magnam
+              quia itaque perferendis fugiat esse voluptas ex consequuntur fuga!
+              Ducimus quidem unde maiores sit! Sed, ullam enim. Quae rem alias
+              nisi.
+            </p>
+          </div>
+        </article>
+        <article class="blog-post">
+          <figure class="img-post">
+            <img
+              src="https://images.pexels.com/photos/7869085/pexels-photo-7869085.jpeg"
+              alt="Maker montando un Robot"
+              width="200px"
+            />
+          </figure>
+          <div class="text-post">
+            <p>
+              Lorem ipsum dolor, sit amet consectetur adipisicing elit. Magnam
+              quia itaque perferendis fugiat esse voluptas ex consequuntur fuga!
+              Ducimus quidem unde maiores sit! Sed, ullam enim. Quae rem alias
+              nisi.
+            </p>
+          </div>
+        </article>
+      </section>
+      <!--Sección contacto-->
+      <section id="contact">
+        <h2>Contacto</h2>
+        <form action="contact-form.js" method="post">
+          <label for="name">Nombre:</label>
+          <input type="text" id="name" name="name" />
+
+          <label for="email">Correo Electrónico</label>
+          <input type="email" id="email" name="email" />
+
+          <button type="submit">Enviar</button>
+          <button type="reset">Limpiar Datos</button>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <div id="social-media">
+        <h2>Redes sociales</h2>
+        <ul>
+          <li>
+            <a href="#">Github</a>
+          </li>
+          <li>
+            <a href="#">Instagram </a>
+          </li>
+          <li>
+            <a href="#">TikTok</a>
+          </li>
+          <li>
+            <a href="#">X</a>
+          </li>
+        </ul>
+      </div>
+      <div id="copyright">
+        <p>Creado por @Atigramakers & @cybermito con 💜</p>
+        <figure id="creative-commons">
+          <img
+            src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-nd.png"
+            alt="Creative Commons Logo"
+          />
+        </figure>
+        <p>Licencia Creative Commons</p>
+      </div>
+    </footer>
+  </body>
+</html>
